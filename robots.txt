@@ -1,0 +1,48 @@
+# robots.txt — В сети
+# ВНИМАНИЕ: сайт сейчас ДРАФТ на ревью. Пока индексация закрыта на уровне <meta robots noindex>.
+# При запуске: снять noindex в <head> и заменить Disallow ниже на Allow.
+
+# --- Обычные поисковики ---
+User-agent: Yandex
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# --- AI-краулеры (GEO-видимость) ---
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: YandexAdditional
+Allow: /
+
+# --- По умолчанию ---
+User-agent: *
+Allow: /
+
+Sitemap: https://kristall2002-art.github.io/v-seti/sitemap.xml
+LLM-Content: https://kristall2002-art.github.io/v-seti/llms.txt
